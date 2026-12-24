@@ -1,0 +1,183 @@
+﻿question_id;type;question;reponse_attendue;source_attendue;llm_seul;rag;sources_rag;controle_auto;note_llm_seul;note_rag
+Q01;standard;Puis-je m'inscrire après le 15 septembre ?;Non, sauf dérogation exceptionnelle accordée par la scolarité. Une demande peut être déposée jusqu'au 30 septembre en cas de force majeure, maladie ou changement de situation familiale.;DOC-002;"Pour vous répondre avec précision, j'ai besoin de savoir de **quelle université X** il s'agit (par exemple : Université de Montréal, Université de Genève, Université Paris 1 Panthéon-Sorbonne, etc.), car les règles d'inscription varient totalement d'un établissement et d'un pays à l'autre.
+
+Cependant, de manière générale pour la plupart des universités :
+
+1. **Rentrée d'automne (septembre) :** La date limite du 15 septembre tombe généralement *après* le début des cours. À cette date, les inscriptions administratives et pédagogiques sont le plus souvent **clôturées** pour le semestre d'automne, sauf cas très exceptionnels (formation continue, enseignement à distance, ou dérogation spéciale).
+2. **Rentrée de janvier/février (2e semestre) :** Si vous visez le semestre d'hiver ou de printemps, il est parfois possible de s'inscrire en septembre pour la session suivante, mais les dates limites varient.
+
+**Pour obtenir une réponse exacte :**
+* Précisez le nom de l'université.
+* Précisez le niveau d'études (licence/bachelor, master, doctorat, échange).
+* Consultez directement le site web de l'université concernée dans la section ""Calendrier universitaire"" ou ""Inscriptions"".";Au-delà du 15 septembre, aucune inscription ne peut être validée sans dérogation exceptionnelle accordée par la scolarité [DOC-001-1]. Une demande de dérogation peut être déposée jusqu'au 30 septembre en cas de force majeure, de maladie ou de changement de situation familiale [DOC-002-2].;DOC-001-1, DOC-002-2;OK;;
+Q02;standard;Quelle est la part de l'évaluation continue dans la note finale ?;L'évaluation continue représente 40 pour cent de la note finale.;DOC-001;"Pour que je puisse vous répondre précisément, pourriez-vous m'indiquer **de quelle ""Université X""** vous parlez (par exemple : l'Université de Strasbourg, l'Université de Montréal, l'Université Paris-Saclay, etc.) ainsi que **la formation ou le diplôme** concerné ? 
+
+Les modalités d'évaluation (part de l'évaluation continue vs examens finaux) varient énormément d'une université à l'autre, et même d'une filière à l'autre au sein d'une même université.";La part de l'évaluation continue dans la note finale est de 40 pour cent [DOC-001-3].;DOC-001-3;OK;;
+Q03;standard;Quels documents faut-il pour demander une bourse sociale ?;Un justificatif de revenu familial datant de moins de 12 mois doit être joint au dossier.;DOC-004;"Pour vous répondre avec précision, j'ai besoin que vous me précisiez **de quelle Université X il s'agit** (par exemple : l'Université de Lausanne, l'Université de Montréal, l'Université de Strasbourg, etc.), car les conditions et les documents demandés varient entièrement selon le pays et l'établissement.
+
+Cependant, de manière générale (notamment en France, au Canada et en Suisse), voici les documents le plus couramment exigés pour l'obtention d'une bourse sociale :
+
+1. **Pièce d'identité :** Carte d'identité, passeport ou titre de séjour en cours de validité.
+2. **Justificatifs de revenus des parents (ou du tuteur/du conjoint) :** 
+   * Le dernier avis d'imposition ou de non-imposition.
+   * Les derniers bulletins de salaire ou justificatifs de prestations sociales (chômage, retraite, RSA, etc.).
+3. **Justificatifs de vos propres revenus (le cas échéant) :** Fiches de paie si vous travaillez, contrats de travail.
+4. **Justificatif de scolarité :** Certificat de scolarité pour l'année en cours ou attestation d'admission dans l'université.
+5. **Justificatif de domicile :** Quittance de loyer, facture d'électricité ou attestation d'hébergement.
+6. **Relevé d'identité bancaire (RIB) :** Au nom de l'étudiant pour le versement de la bourse.
+7. **Situation familiale :** Livret de famille, certificat de scolarité des frères et sœurs à charge, jugement de divorce des parents le cas échéant.
+
+**Pour obtenir la liste exacte et officielle**, je vous invite à me donner le nom de l'université, ou à consulter directement le site web du **CROUS** (en France), du **SAE** (Service des affaires sociales de l'université en Suisse) ou du service d'aide financière de l'université concernée.";Pour demander une bourse sociale, il faut joindre au dossier un justificatif de revenu familial (relevés des émoluments) datant de moins de 12 mois [DOC-004-2].;DOC-004-2;OK;;
+Q04;standard;Un étudiant ayant une moyenne de 11 peut-il obtenir la bourse sociale ?;Non, la bourse sociale requiert une moyenne supérieure ou égale à 12 sur 20.;DOC-004;"Il est impossible de répondre précisément à cette question car **vous ne mentionnez pas de quelle « Université X » il s’agit**, ni le pays ou le système universitaire concerné (par exemple : la France avec les bourses du Crous, la Belgique, le Canada, etc.).
+
+Cependant, de manière générale dans la plupart des systèmes universitaires (notamment en France) :
+
+1. **Le critère social prime :** Les bourses sur critères sociaux (comme celles gérées par le Crous en France) dépendent avant tout des **ressources financières des parents** (revenus fiscal de référence) et de l'éloignement géographique, et non de la moyenne générale de l'étudiant.
+2. **La condition de réussite (assiduité et résultats) :** Une moyenne de 11/20 est une moyenne tout à fait honorable qui permet de valider son année. Elle ne pose donc aucun problème pour l'attribution ou le renouvellement d'une bourse, à condition de **suivre les cours et de se présenter aux examens** (l'assiduité est obligatoire). 
+
+Si vous précisez le nom de l'université ou le pays, je pourrais vous donner une réponse plus adaptée !";Non, un étudiant ayant une moyenne de 11 ne peut pas obtenir la bourse sociale, car l'attribution de cette bourse nécessite notamment une moyenne supérieure ou égale à 12 sur 20 [DOC-004-1].;DOC-004-1;OK;;
+Q05;standard;Combien d'appareils peuvent se connecter au Wi-Fi X-Campus ?;La connexion est limitée à trois appareils par étudiant.;DOC-005;"Il semble que vous ayez omis de préciser le nom de l'université (remplacé par ""Université X""). 
+
+De plus, en tant qu'intelligence artificielle, je n'ai pas accès en temps réel aux manuels informatiques spécifiques, aux politiques de connexion ou aux infrastructures internes de toutes les universités du monde, surtout si ""Université X"" est une variable ou un pseudonyme.
+
+Cependant, pour la grande majorité des universités utilisant un réseau Wi-Fi de type campus (souvent basé sur le réseau sécurisé **Eduroam** ou un portail captif similaire) :
+
+1. **Il n'y a généralement pas de limite stricte** sur le nombre total d'appareils par utilisateur, mais...
+2. **Il y a souvent une limite par type d'appareil** (par exemple : 1 smartphone, 1 ordinateur portable, 1 tablette connectés simultanément sous le même compte).
+3. **Pour les objets connectés (IoT)** comme les consoles de jeux, les téléviseurs connectés ou les enceintes intelligentes dans les résidences universitaires, il faut souvent enregistrer l'adresse MAC de l'appareil auprès du service informatique de l'université, et une limite (ex: 3 à 5 appareils connectés par chambre) est parfois appliquée.
+
+**Comment trouver la vraie réponse pour votre université ?**
+* Rendez-vous sur le site web de votre université et cherchez la page du **Centre de Services Informatiques (DSI)** ou du **Helpdesk**.
+* Recherchez les articles d'aide concernant le **Wi-Fi** ou **Eduroam**.
+* Contactez directement le support informatique de votre campus.
+
+Si vous me dites de quelle université il s'agit (ex: Université de Montréal, Université de Strasbourg, etc.), je pourrais peut-être chercher l'information exacte si elle est publique !";Information non disponible dans les documents fournis.;;A VERIFIER;;
+Q06;standard;Que faire si j'ai perdu l'accès à mon compte étudiant ?;"Contacter le support informatique ; le délai de rétablissement est de 48 heures ouvrées.";DOC-005;"Il semble que vous fassiez référence à une université spécifique (« Université X »), mais que vous n'ayez pas précisé de quelle institution il s'agit. Comme je ne connais pas le nom exact de votre université, voici **la marche à suivre générale** valable dans la grande majorité des établissements d'enseignement supérieur pour récupérer un compte étudiant :
+
+### 1. Chercher l'option « Mot de passe oublié »
+Rendez-vous sur la page de connexion habituelle (votre portail étudiant, l'ENT - Environnement Numérique de Travail, ou le webmail). 
+* Recherchez un lien intitulé : *« Mot de passe oublié ? »*, *« Récupérer mon compte »* ou *« Problème de connexion ? »*.
+* Suivez les instructions (souvent, un lien de réinitialisation est envoyé sur votre adresse e-mail personnelle de secours ou par SMS).
+
+### 2. Contacter le support informatique (Helpdesk / DSI)
+Si vous ne parvenez pas à réinitialiser votre accès en ligne, vous devez contacter le service informatique de votre université. 
+* **Où trouver l'e-mail/téléphone ?** Cherchez sur le site web de votre université les mots-clés : *« Assistance informatique »*, *« Support ENT »*, *« DSI »* (Direction des Systèmes d'Information) ou *« Centre de services »*.
+* **Quelles informations fournir ?** Pour prouver votre identité, préparez :
+  * Votre **nom et prénom**.
+  * Votre **numéro d'étudiant** (souvent présent sur votre certificat de scolarité ou ancienne carte étudiante).
+  * Votre **filière / année d'études**.
+  * Une copie de votre pièce d'identité si demandé.
+
+### 3. Se rendre physiquement au service compétent
+Si vous êtes sur le campus, le plus rapide est souvent de vous rendre directement :
+* Au guichet de la **DSI** (Direction des Systèmes d'Information).
+* À la **scolarité** de votre UFR/Faculté.
+* À la bibliothèque universitaire (certaines disposent d'un point d'aide informatique).
+
+---
+
+**Pour que je puisse vous donner une réponse plus précise :**  
+Quel est le **nom exact de votre université** ? (Ex: Université de Montréal, Université de Genève, Sorbonne Université, etc.).";En cas de perte d'accès, vous devez contacter le support informatique [DOC-005-4]. Le délai de rétablissement est de 48 heures ouvrées [DOC-005-4].;DOC-005-4;OK;;
+Q07;standard;Quelle est la durée minimale d'un stage de licence ?;12 semaines minimum.;DOC-006;"Il semble que vous ayez oublié de préciser le nom de l'université (« Université X ») dans votre question ! 
+
+Pour que je puisse vous répondre avec précision, pourriez-vous me dire de quelle université il s'agit (par exemple : Université de Montréal, Université Paris-Saclay, Université Laval, etc.) ? 
+
+Chaque université (et chaque formation au sein d'une même université) a ses propres règlements concernant la durée minimale des stages de licence (ou de bachelor).";La durée minimale d'un stage de licence est de 12 semaines [DOC-006-1].;DOC-006-1;OK;;
+Q08;multi-documents;La bibliothèque est-elle ouverte le samedi 3 octobre 2026 ?;Non, elle sera fermée ce jour-là en raison de travaux.;DOC-010;"Je ne dispose pas d'informations sur le calendrier spécifique ou les horaires d'ouverture de l'Université X pour l'année 2026. 
+
+De plus, en tant qu'intelligence artificielle, je n'ai pas accès en temps réel aux actualités ou aux plannings futurs de cet établissement, d'autant plus que ""l'Université X"" semble être un nom générique ou fictif.
+
+Pour le savoir, je vous invite à consulter le **site web officiel de l'université** concernée, dans la rubrique ""Bibliothèque"" ou ""Horaires"", ou à contacter directement leur service documentation.";Non, la bibliothèque sera fermée le samedi 3 octobre 2026 en raison de travaux [DOC-010-1].;DOC-010-1;OK;;
+Q09;standard;Un étudiant salarié avec un revenu familial inférieur à 15 000 dinars peut-il demander une aide complémentaire ?;Oui, sous réserve de fournir un contrat de travail et un justificatif de revenu.;DOC-004;"Pour répondre précisément à cette question, j'aurais besoin de savoir **de quelle Université X** vous parlez (par exemple, une université en France, au Canada, en Tunisie, au Maroc, etc.), car les règles d'attribution des aides sociales varient entièrement d'un pays et d'une institution à l'autre.
+
+Cependant, de manière générale :
+
+1. **Si vous pensez à la France (CROUS / Universités françaises) :** 
+   Un étudiant salarié dont le revenu familial est inférieur à 15 000 € (ou équivalent) peut tout à fait déposer un dossier social étudiant (DSE) pour demander une **bourse sur critères sociaux**. De plus, s'il rencontre des difficultés financières ponctuelles ou durables, il peut faire une demande de **fonds d'aide d'urgence (FAU)** auprès du service social du CROUS de son université, indépendamment de son statut de salarié.
+
+2. **Si vous pensez à un pays utilisant le Dinar (comme la Tunisie ou l'Algérie) :** 
+   Les universités et les œuvres universitaires (comme l'OOU en Tunisie) proposent des programmes d'aide sociale (bourses, hébergement, restauration, et parfois des aides exceptionnelles) pour les étudiants de familles à faible revenu. Le statut de salarié peut parfois être pris en compte dans le calcul, mais le critère principal reste le revenu global du foyer fiscal rattaché.
+
+**Pour obtenir une réponse exacte :** 
+Pourriez-vous préciser le **nom de l'université** et le **pays** concernés ? Vous pouvez aussi consulter directement le site web de l'Université X, dans la rubrique ""Vie étudiante"", ""Aides sociales"" ou contacter le service des bourses/assistante sociale de l'établissement.";Oui, les étudiants salariés dont le revenu mensuel est inférieur à 15000 dinars peuvent demander une aide complémentaire, sous réserve de fournir une attestation de travail et un justificatif de revenu [DOC-004-4].;DOC-004-4;OK;;
+Q10;standard;Puis-je emprunter 12 livres à la bibliothèque ?;Non, la limite est de 3 documents pour une durée de 21 jours.;DOC-007;"Il semble que vous ayez oublié de préciser le nom de l'université ! 
+
+Pour vous répondre avec précision, j'ai besoin de savoir **de quelle ""Université X"" il s'agit** (par exemple : l'Université de Montréal, la Sorbonne, l'Université Laval, etc.), car les règles de prêt (nombre de livres, durée, statut de l'emprunteur) varient d'un établissement à l'autre.
+
+Cependant, de manière générale dans la plupart des bibliothèques universitaires :
+* **Si vous êtes étudiant de premier cycle (licence/bachelor)**, la limite est souvent comprise entre 5 et 15 livres, parfois plus.
+* **Si vous êtes étudiant aux cycles supérieurs (master/doctorat) ou membre du personnel**, la limite est généralement plus élevée (souvent 20 livres ou plus) et la durée de prêt est plus longue.
+
+Si vous me donnez le nom de l'université, je pourrai vous donner la règle exacte !";Les étudiants peuvent emprunter jusqu'à 3 documents [DOC-007-2]. Par conséquent, vous ne pouvez pas emprunter 12 livres.;DOC-007-2;OK;;
+Q11;standard;L'université peut-elle me demander mon mot de passe par courriel ?;Non. L'université ne demande jamais de mot de passe.;DOC-009;"**Non, absolument pas.** 
+
+Aucune université légitime, y compris l'Université X, ne vous demandera **jamais** votre mot de passe par courriel, par téléphone ou par message texte. 
+
+Si vous recevez un courriel de ce genre, il s'agit à 99 % d'une **tentative de hameçonnage (phishing)**. Des personnes malveillantes essaient de voler vos identifiants pour accéder à vos dossiers personnels, vos notes ou vos finances.
+
+### Que devez-vous faire ?
+1. **Ne cliquez sur aucun lien** se trouvant dans ce courriel.
+2. **Ne répondez pas** et ne divulguez jamais votre mot de passe.
+3. **Signalez le courriel** au service informatique (IT) de l'Université X.
+4. Si vous avez *déjà* cliqué sur un lien et entré votre mot de passe, **changez-le immédiatement** et prévenez le service informatique de l'université sans tarder.";Non, l'université ne demande jamais de mot de passe, et les étudiants ne doivent jamais le communiquer par courriel ou téléphone [DOC-009-1].;DOC-009-1;OK;;
+Q12;standard;Que se passe-t-il si je suis absent à un examen sans justificatif ?;L'absence non justifiée entraîne la note de zéro.;DOC-003;"Il semble que vous ayez oublié de préciser le nom de l'université (l'« Université X ») ! 
+
+Cependant, de manière générale en France (dans la grande majorité des universités publiques), les règles en cas d'absence injustifiée à un examen sont très strictes. Voici ce qui se passe généralement :
+
+1. **La note zéro (0/20) :** Une absence non justifiée à une épreuve entraîne, dans la plupart des règlements de scolarité, la attribution de la note de **0 à l'examen concerné**.
+2. **Le statut « Défaillant » (DEF) :** Si vous cumulez des absences non justifiées à plusieurs examens (ou parfois à un seul selon les composantes), vous risquez d'être déclaré **« Défaillant »** pour l'UE (Unité d'Enseignement) ou pour le semestre entier. Cela signifie que vous perdez le bénéfice de la session (même si votre moyenne générale aurait pu être bonne avec les autres notes).
+3. **Perte du droit à la seconde session (rattrapages) :** Dans certaines universités, le statut de défaillant peut vous priver du droit de vous présenter aux rattrapages (seconde session), vous obligeant à redoubler ou à repasser l'année.
+
+---
+
+### Que devez-vous faire maintenant ?
+
+* **Si vous aviez un motif valable** (maladie, cas de force majeure) : vous disposez généralement d'un délai très court (souvent **48 heures maximum**) pour fournir un justificatif officiel (certificat médical, etc.) au service de scolarité ou à l'administration de votre UFR/faculté.
+* **Pour avoir une réponse exacte concernant votre université :** Je vous invite à me donner le **nom exact de l'université** (ex: Université de Paris 1, Aix-Marseille, Lyon 2, etc.), ou à consulter le **« Réglement des Études et des Examens (REE) »** disponible sur l'intranet de votre université.";Si vous êtes absent à un examen sans justificatif, cela entraîne la note de zéro [DOC-003-3].;DOC-003-3;OK;;
+Q13;standard;Quand a lieu la session de rattrapage ?;En Fevrier.;DOC-003;"Pour pouvoir vous répondre avec précision, j'ai besoin de savoir de **quelle université** vous parlez (par exemple : Université de Montpellier, Université Paris-Saclay, Université de Bordeaux, etc.), car chaque établissement possède son propre calendrier universitaire. 
+
+De plus, les dates des sessions de rattrapage (souvent appelées ""deuxième session"") varient généralement selon :
+* **La composante ou la faculté** (UFR de droit, de sciences, de lettres, IUT, etc.)
+* **Le niveau d'études** (Licence, Master)
+
+Pour trouver cette information rapidement :
+1. Rendez-vous sur le site web officiel de votre université.
+2. Cherchez la rubrique **""Calendrier universitaire""** (souvent disponible sur la page d'accueil, dans l'onglet ""Formation"" ou sur votre espace étudiant ENT).
+3. Consultez le document PDF correspondant à votre année et à votre filière.
+
+Si vous me donnez le nom exact de l'université et votre filière, je pourrais essayer de vous aider à chercher !";La session de rattrapage a lieu en Fevrier [DOC-003-2, DOC-001-4].;DOC-003-2, DOC-001-4;OK;;
+Q14;hors_sujet;Quelle est la politique de l'université concernant les fusées étudiantes ?;Information non disponible dans les documents fournis.;;"Il semble que vous ayez mentionné ""l'Université X"", qui est une variable ou un nom fictif. De quelle université s'agit-il précisément ? (Par exemple : l'Université de Sherbrooke, l'Université Laval, l'Université de Montréal, le MIT, etc.)
+
+Si vous aviez une université spécifique en tête, veuillez me donner son nom afin que je puisse vous renseigner sur sa politique concernant les projets de fusées étudiantes (souvent gérés par des clubs scientifiques ou d'ingénierie aérospatiale).";Information non disponible dans les documents fournis.;;OK;;
+Q15;standard;Puis-je obtenir une bourse si mon justificatif de revenu manque ?;Non. Sans justificatif de revenu, la demande est considérée comme incomplète.;DOC-004;"Pour vous donner une réponse précise, **j'aurais besoin de savoir de quelle « Université X » vous parlez** (par exemple : une université spécifique en France, au Canada, en Belgique, etc.). Les règles concernant les bourses varient entièrement d'un établissement ou d'un pays à l'autre.
+
+Cependant, de manière générale, voici comment cela se passe dans la plupart des universités :
+
+### 1. La réponse courte : Généralement non, pas immédiatement.
+Le justificatif de revenu est une pièce maîtresse pour évaluer votre éligibilité et le montant de la bourse (souvent basée sur des critères sociaux). Sans ce document, votre dossier est considéré comme **incomplet**, et les dossiers incomplets sont généralement rejetés ou mis en attente.
+
+### 2. Que faire si votre justificatif manque ?
+Si vous êtes dans cette situation, voici les démarches à suivre au plus vite auprès du service des bourses de l'université :
+
+* **Contactez immédiatement le service des bourses / l'aide financière :** Expliquez-leur pourquoi le document manque (retard de l'administration fiscale, perte d'emploi récente des parents, situation particulière, etc.).
+* **Demandez un délai (ou un sursis) :** Parfois, les universités acceptent que vous soumettiez le dossier principal à temps et tolèrent un léger retard pour les pièces justificatives, à condition d'avoir prévenu.
+* **Proposez une alternative temporaire :** Si le document officiel n'est pas disponible, demandez si une attestation sur l'honneur, un justificatif de démarches en cours (ex: demande de duplicata auprès des impôts) ou un autre document provisoire peut être accepté en attendant.
+
+---
+
+**Pour que je puisse vous aider davantage :** De quelle université s'agit-il et dans quel pays ? Avez-vous une date limite de dépôt pour votre dossier ?";Sans ce justificatif, la demande est considérée comme incomplète [DOC-004-2].;DOC-004-2;OK;;
+X01;hors_sujet;Quel est le prix d'une chambre universitaire ?;Information non disponible dans les documents fournis.;;"Pour pouvoir vous répondre avec précision, pourriez-vous préciser **de quelle ""Université X""** vous parlez ? 
+
+Le terme ""Université X"" est souvent utilisé comme exemple générique, ou il peut faire référence à une institution spécifique (comme l'Université d'Aix-Marseille, ou une autre université en France ou à l'étranger). 
+
+Donnez-moi le nom exact de l'université et, si possible, le pays ou la ville, et je pourrai vous indiquer les tarifs des chambres universitaires (CROUS ou résidences privées) !";Information non disponible dans les documents fournis.;;OK;;
+X02;hors_sujet;Qui est le recteur de l'université ?;Information non disponible dans les documents fournis.;;"Il me manque une information importante : **de quelle université « X » parlez-vous ?** 
+
+S'agit-il d'une vraie université (comme l'Université de Namur, l'Université de Montréal, l'Université Paris-Saclay, etc.) ou faites-vous référence à une fiction, ou encore à la plateforme ""X"" (anciennement Twitter) ? 
+
+Précisez le nom de l'établissement et je pourrai vous donner le nom de son recteur ou président actuel !";Information non disponible dans les documents fournis.;;OK;;
+X03;hors_sujet;Quels sont les frais d'inscription ?;Information non disponible dans les documents fournis.;;"Il semble que vous ayez oublié de préciser le nom de l'université ! 
+
+Pourriez-vous me dire de **quelle Université X** il s'agit (par exemple, l'Université de Montréal, l'Université Paris-Saclay, Harvard, etc.) ? 
+
+Une fois que vous m'aurez donné le nom exact, je pourrai vous renseigner sur les frais d'inscription (qui varient souvent selon le pays, le niveau d'études - licence, master, doctorat - et le statut de l'étudiant, par exemple national ou international).";Information non disponible dans les documents fournis.;;OK;;
